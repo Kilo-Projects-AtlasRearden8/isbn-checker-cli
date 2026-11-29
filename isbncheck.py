@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """ISBN-10 and ISBN-13 validation and barcode derivation for authors and publishers.
 
 Local-first command line tool. No API keys, no network access, no personal data.
