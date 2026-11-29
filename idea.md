@@ -1,0 +1,6 @@
+Problem: Self-published authors and small publishers mistype ISBNs when listing books on KDP, Amazon, eBay, or sending files to printers; one wrong digit invalidates the barcode and breaks listings, causing lost sales and rework. Example: Dylan Asdale types 978-1-23456-789-7 instead of the correct 978-1-23456-789-0 when setting up "The Massive AI Manual" on KDP, so Amazon rejects the barcode and the listing must be corrected.
+Who: Self-published authors, indie publishers, and small presses (e.g., Asdale Dynamics, LLC) preparing books for KDP, Amazon, eBay, and IngramSpark.
+Today: They calculate check digits by hand or use web calculators, which is slow, error-prone, requires internet, and leaves no audit trail of which ISBNs were validated.
+Alternatives: (1) ISBN.org check digit calculator — web-based, requires internet, no local log, not scriptable; (2) GS1 barcode tools — built for large publishers, overpriced and overcomplicated for indie authors. Both lack an offline, local-first CLI authors can run and log from.
+Why this wins: A tiny MIT-licensed Python CLI that validates ISBN-10 and ISBN-13 check digits offline, derives the EAN-13 barcode number, writes beginner-friendly errors, and appends results to a local log with no keys and no network.
+VERDICT: BUILD
